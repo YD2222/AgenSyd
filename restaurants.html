@@ -11,8 +11,8 @@ window.addEventListener('load',function(){setTimeout(load,3000);});})();
 
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Création de site web pour restaurant en 72h | AgenSyd</title>
-  <meta name="description" content="AgenSyd crée le site web de votre restaurant en 72h : menu digital, réservation en ligne, photos, référencement Google. À partir de 1199€, tout inclus." />
+  <title>Agence web pour restaurant : site en 72h | AgenSyd</title>
+  <meta name="description" content="Agence web pour restaurants : AgenSyd crée le site de votre restaurant en 72h : menu digital, réservation en ligne, photos, référencement Google. À partir de 1199€, tout inclus." />
   <meta property="og:title" content="Site web pour restaurant en 72h : AgenSyd" />
   <meta property="og:description" content="Menu digital, réservation en ligne, référencement local. Votre site de restaurant livré en 72h, à partir de 1199€." />
   <meta property="og:type" content="website" />
@@ -28,28 +28,95 @@ window.addEventListener('load',function(){setTimeout(load,3000);});})();
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Archivo+Black&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
   <noscript><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Archivo+Black&display=swap" rel="stylesheet" /></noscript>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Service",
-        "name": "Création de site web pour restaurant",
-        "provider": { "@type": "Organization", "name": "AgenSyd", "url": "https://www.agensyd.fr/" },
-        "areaServed": { "@type": "Country", "name": "France" },
-        "serviceType": "Création de site vitrine pour restaurant",
-        "description": "Site web sur-mesure pour restaurant livré en 72h : menu digital, réservation en ligne, galerie photos, référencement local.",
-        "offers": { "@type": "Offer", "priceCurrency": "EUR", "price": "1199", "url": "https://www.agensyd.fr/#pricing" }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Création de site web pour restaurant",
+      "provider": {
+        "@id": "https://www.agensyd.fr/#organization"
       },
-      {
-        "@type": "WebPage",
-        "@id": "https://www.agensyd.fr/restaurants.html",
-        "url": "https://www.agensyd.fr/restaurants.html",
-        "name": "Création de site web pour restaurant en 72h | AgenSyd",
-        "isPartOf": { "@type": "WebSite", "url": "https://www.agensyd.fr/", "name": "AgenSyd" },
-        "inLanguage": "fr-FR"
+      "areaServed": {
+        "@type": "Country",
+        "name": "France"
+      },
+      "serviceType": "Création de site vitrine pour restaurant",
+      "description": "Site web sur-mesure pour restaurant livré en 72h : menu digital, réservation en ligne, galerie photos, référencement local.",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "EUR",
+        "price": "1199",
+        "url": "https://www.agensyd.fr/#pricing"
       }
-    ]
-  }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.agensyd.fr/restaurants.html",
+      "url": "https://www.agensyd.fr/restaurants.html",
+      "name": "Création de site web pour restaurant en 72h | AgenSyd",
+      "isPartOf": {
+        "@id": "https://www.agensyd.fr/#website"
+      },
+      "inLanguage": "fr-FR",
+      "breadcrumb": {
+        "@id": "https://www.agensyd.fr/restaurants.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.agensyd.fr/#organization",
+      "name": "AgenSyd",
+      "legalName": "SYD INVEST",
+      "url": "https://www.agensyd.fr/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.agensyd.fr/logo.png"
+      },
+      "email": "contact@agensyd.fr",
+      "telephone": "+33698312855",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "45 boulevard des Belges",
+        "postalCode": "69006",
+        "addressLocality": "Lyon",
+        "addressCountry": "FR"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/agensyd/",
+        "https://www.instagram.com/agensyd/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.agensyd.fr/#website",
+      "url": "https://www.agensyd.fr/",
+      "name": "AgenSyd",
+      "publisher": {
+        "@id": "https://www.agensyd.fr/#organization"
+      },
+      "inLanguage": "fr-FR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.agensyd.fr/restaurants.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://www.agensyd.fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sites pour restaurants",
+          "item": "https://www.agensyd.fr/restaurants.html"
+        }
+      ]
+    }
+  ]
+}
   </script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -61,7 +128,7 @@ window.addEventListener('load',function(){setTimeout(load,3000);});})();
       --gradient-soft: #E8EEFF;
       --bg: #FFFFFF; --surface: #FFFFFF; --surface-2: #F3F7FF;
       --border: #E1E7F5; --border-strong: #BFD0F5;
-      --text: #0A1033; --text-2: #4A5278; --text-3: #8089AD;
+      --text: #0A1033; --text-2: #4A5278; --text-3: #66708F;
       --radius: 16px; --radius-sm: 10px;
       --shadow: 0 4px 16px rgba(30,60,255,.08), 0 2px 6px rgba(0,0,0,.04);
       --shadow-lg: 0 20px 60px rgba(30,60,255,.14), 0 8px 24px rgba(0,0,0,.06);
@@ -184,7 +251,7 @@ window.addEventListener('load',function(){setTimeout(load,3000);});})();
     .hx-glass:hover { transform: rotate(0deg) !important; }
     .hx-big { font-family: 'Archivo Black', 'Arial Black', Impact, sans-serif; font-size: 2.3rem; line-height: 1; color: #fff; text-shadow: 0.03rem 0.03rem 0 #0A1FA0, 0.06rem 0.06rem 0 #0A1FA0, 0.09rem 0.09rem 0 #0A1FA0, 0.12rem 0.12rem 0 #0A1FA0, 0.15rem 0.15rem 0 #0A1FA0, 0.18rem 0.18rem 0 #0A1FA0, 0.21rem 0.21rem 0 #0A1FA0; margin-bottom: .6rem; }
     .hx-n { font-weight: 700; font-size: 1rem; color: #fff; margin: 0; }
-    .hx-m { font-size: .72rem; color: rgba(255,255,255,.85); margin: .3rem 0 0; }
+    .hx-m { font-size: .72rem; color: rgba(255,255,255,.95); margin: .3rem 0 0; }
     @keyframes hx-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -14px; } }
     @keyframes hx-spin { to { transform: rotate(360deg); } }
     .hx-badge { position: absolute; z-index: 40; width: 7.6rem; height: 7.6rem; border-radius: 50%; background: #4DB8FF; color: #0A1033;
@@ -264,6 +331,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </nav>
 
+<main id="main">
 <header class="hero">
   <div class="hx-grid" aria-hidden="true"></div>
   <div class="container hero-grid">
@@ -281,7 +349,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div>
       <div class="mockup-wrapper">
-<a class="hx-badge hx-badge-sub" href="index.html#contact" aria-label="Devis gratuit sous 2 heures, démarrer mon projet"><div class="ring" aria-hidden="true"><svg viewBox="0 0 100 100"><path id="hxCircle" d="M 50, 50 m -36, 0 a 36,36 0 1,1 72,0 a 36,36 0 1,1 -72,0" fill="none"/><text><textPath href="#hxCircle" startOffset="0%" textLength="222" lengthAdjust="spacing">Devis gratuit sous 2h • Voir mon site •</textPath></text></svg></div><svg class="go" viewBox="0 0 100 100" aria-hidden="true"><path d="M20,80 Q 40,50 30,30 T 80,20"/><path d="M60,10 L80,20 L70,40"/></svg></a>
+<a class="hx-badge hx-badge-sub" href="index.html#contact" aria-label="Devis gratuit sous 2h, voir mon site"><div class="ring" aria-hidden="true"><svg viewBox="0 0 100 100"><path id="hxCircle" d="M 50, 50 m -36, 0 a 36,36 0 1,1 72,0 a 36,36 0 1,1 -72,0" fill="none"/><text><textPath href="#hxCircle" startOffset="0%" textLength="222" lengthAdjust="spacing">Devis gratuit sous 2h • Voir mon site •</textPath></text></svg></div><svg class="go" viewBox="0 0 100 100" aria-hidden="true"><path d="M20,80 Q 40,50 30,30 T 80,20"/><path d="M60,10 L80,20 L70,40"/></svg></a>
         <div class="mockup-inner">
           <div class="mockup-bar">
             <div class="mockup-dot" style="background:#FF5F57"></div>
@@ -406,6 +474,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="cross-text">AgenSyd est une agence web basée à Lyon 6e. Découvrez aussi <a href="agence-web-lyon.html">notre agence web à Lyon</a>, <a href="crm.html">le CRM sur mesure</a>, <a href="hotels.html">les sites pour hôtels</a>, <a href="spas.html">les sites pour spas</a> et <a href="sous-traitance.html">la sous-traitance en marque blanche</a>.</p>
   </div>
 </section>
+
+</main>
 
 <footer>
   <p>© 2025 SYD INVEST, AgenSyd · SIRET 104 059 954 00012 · 45 boulevard des Belges, 69006 Lyon · <a href="tel:+33698312855">06 98 31 28 55</a></p>

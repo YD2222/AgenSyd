@@ -11,8 +11,8 @@ window.addEventListener('load',function(){setTimeout(load,3000);});})();
 
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CRM sur mesure pour agences de location, hôtels et spas | AgenSyd</title>
-  <meta name="description" content="AgenSyd conçoit un CRM sur mesure pour les métiers à réservations : location de véhicules, hôtels, spas. Audit gratuit de 20 minutes pour cerner votre besoin." />
+  <title>CRM sur mesure : location, hôtels, spas, agences de voyage | AgenSyd</title>
+  <meta name="description" content="AgenSyd conçoit un CRM sur mesure pour les métiers à réservations : location de véhicules, hôtels, spas, agences de voyage, offices de tourisme. Audit gratuit de 20 minutes pour cerner votre besoin." />
   <meta property="og:title" content="CRM sur mesure | AgenSyd" />
   <meta property="og:description" content="Réservations, clients et relances au même endroit. On commence par un audit gratuit de 20 minutes." />
   <meta property="og:type" content="website" />
@@ -56,7 +56,10 @@ window.addEventListener('load',function(){setTimeout(load,3000);});})();
       "about": {
         "@id": "https://www.agensyd.fr/crm.html#service"
       },
-      "inLanguage": "fr-FR"
+      "inLanguage": "fr-FR",
+      "breadcrumb": {
+        "@id": "https://www.agensyd.fr/crm.html#breadcrumb"
+      }
     },
     {
       "@type": "FAQPage",
@@ -82,7 +85,7 @@ window.addEventListener('load',function(){setTimeout(load,3000);});})();
           "name": "Pour quels métiers ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nous sommes capables de développer un CRM sur mesure pour toute activité. L'audit gratuit de 20 minutes sert à voir ce dont la vôtre a besoin."
+            "text": "Nous sommes capables de développer un CRM sur mesure pour toute activité : location de véhicules, hôtels, spas, agences de voyage, offices de tourisme… L'audit gratuit de 20 minutes sert à voir ce dont la vôtre a besoin."
           }
         },
         {
@@ -110,6 +113,58 @@ window.addEventListener('load',function(){setTimeout(load,3000);});})();
           }
         }
       ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.agensyd.fr/#organization",
+      "name": "AgenSyd",
+      "legalName": "SYD INVEST",
+      "url": "https://www.agensyd.fr/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.agensyd.fr/logo.png"
+      },
+      "email": "contact@agensyd.fr",
+      "telephone": "+33698312855",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "45 boulevard des Belges",
+        "postalCode": "69006",
+        "addressLocality": "Lyon",
+        "addressCountry": "FR"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/agensyd/",
+        "https://www.instagram.com/agensyd/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.agensyd.fr/#website",
+      "url": "https://www.agensyd.fr/",
+      "name": "AgenSyd",
+      "publisher": {
+        "@id": "https://www.agensyd.fr/#organization"
+      },
+      "inLanguage": "fr-FR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.agensyd.fr/crm.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://www.agensyd.fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CRM sur mesure",
+          "item": "https://www.agensyd.fr/crm.html"
+        }
+      ]
     }
   ]
 }
@@ -124,7 +179,7 @@ window.addEventListener('load',function(){setTimeout(load,3000);});})();
       --gradient-soft: #E8EEFF;
       --bg: #FFFFFF; --surface: #FFFFFF; --surface-2: #F3F7FF;
       --border: #E1E7F5; --border-strong: #BFD0F5;
-      --text: #0A1033; --text-2: #4A5278; --text-3: #8089AD;
+      --text: #0A1033; --text-2: #4A5278; --text-3: #66708F;
       --radius: 16px; --radius-sm: 10px;
       --shadow: 0 4px 16px rgba(30,60,255,.08), 0 2px 6px rgba(0,0,0,.04);
       --shadow-lg: 0 20px 60px rgba(30,60,255,.14), 0 8px 24px rgba(0,0,0,.06);
@@ -262,7 +317,7 @@ window.addEventListener('load',function(){setTimeout(load,3000);});})();
     .hx-glass:hover { transform: rotate(0deg) !important; }
     .hx-big { font-family: 'Archivo Black', 'Arial Black', Impact, sans-serif; font-size: 2.3rem; line-height: 1; color: #fff; text-shadow: 0.03rem 0.03rem 0 #0A1FA0, 0.06rem 0.06rem 0 #0A1FA0, 0.09rem 0.09rem 0 #0A1FA0, 0.12rem 0.12rem 0 #0A1FA0, 0.15rem 0.15rem 0 #0A1FA0, 0.18rem 0.18rem 0 #0A1FA0, 0.21rem 0.21rem 0 #0A1FA0; margin-bottom: .6rem; }
     .hx-n { font-weight: 700; font-size: 1rem; color: #fff; margin: 0; }
-    .hx-m { font-size: .72rem; color: rgba(255,255,255,.85); margin: .3rem 0 0; }
+    .hx-m { font-size: .72rem; color: rgba(255,255,255,.95); margin: .3rem 0 0; }
     @keyframes hx-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -14px; } }
     @keyframes hx-spin { to { transform: rotate(360deg); } }
     .hx-badge { position: absolute; z-index: 40; width: 7.6rem; height: 7.6rem; border-radius: 50%; background: #4DB8FF; color: #0A1033;
@@ -346,6 +401,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </nav>
 
+<main id="main">
 <header class="hero">
   <div class="hx-grid" aria-hidden="true"></div>
   <div class="container hero-grid"><div>
@@ -356,14 +412,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="https://wa.me/33698312855?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20audit%20gratuit%20de%2020%20minutes%20pour%20un%20CRM%20avec%20AgenSyd." target="_blank" rel="noopener" class="btn btn-primary">Réserver mon audit gratuit</a>
       <a href="tel:+33698312855" class="btn btn-ghost">Nous appeler</a>
     </div>
-  </div><div class="hx-cards-col"><div class="hx-card"><div class="hx-glass"><div class="hx-big">20 min</div><p class="hx-n">Audit gratuit</p><p class="hx-m">sans engagement</p></div></div><div class="hx-card"><div class="hx-glass"><div class="hx-big">CRM</div><p class="hx-n">Sur mesure</p><p class="hx-m">pensé pour votre métier</p></div></div><a class="hx-badge " href="https://wa.me/33698312855?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20audit%20gratuit%20de%2020%20minutes%20pour%20un%20CRM%20avec%20AgenSyd." target="_blank" rel="noopener" aria-label="Réserver un audit gratuit de 20 minutes par WhatsApp"><div class="ring" aria-hidden="true"><svg viewBox="0 0 100 100"><path id="hxCircle" d="M 50, 50 m -36, 0 a 36,36 0 1,1 72,0 a 36,36 0 1,1 -72,0" fill="none"/><text><textPath href="#hxCircle" startOffset="0%" textLength="222" lengthAdjust="spacing">Audit gratuit 20 min • Réservez •</textPath></text></svg></div><svg class="go" viewBox="0 0 100 100" aria-hidden="true"><path d="M20,80 Q 40,50 30,30 T 80,20"/><path d="M60,10 L80,20 L70,40"/></svg></a></div></div>
+  </div><div class="hx-cards-col"><div class="hx-card"><div class="hx-glass"><div class="hx-big">20 min</div><p class="hx-n">Audit gratuit</p><p class="hx-m">sans engagement</p></div></div><div class="hx-card"><div class="hx-glass"><div class="hx-big">CRM</div><p class="hx-n">Sur mesure</p><p class="hx-m">pensé pour votre métier</p></div></div><a class="hx-badge " href="https://wa.me/33698312855?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20audit%20gratuit%20de%2020%20minutes%20pour%20un%20CRM%20avec%20AgenSyd." target="_blank" rel="noopener" aria-label="Audit gratuit 20 min, réservez par WhatsApp"><div class="ring" aria-hidden="true"><svg viewBox="0 0 100 100"><path id="hxCircle" d="M 50, 50 m -36, 0 a 36,36 0 1,1 72,0 a 36,36 0 1,1 -72,0" fill="none"/><text><textPath href="#hxCircle" startOffset="0%" textLength="222" lengthAdjust="spacing">Audit gratuit 20 min • Réservez •</textPath></text></svg></div><svg class="go" viewBox="0 0 100 100" aria-hidden="true"><path d="M20,80 Q 40,50 30,30 T 80,20"/><path d="M60,10 L80,20 L70,40"/></svg></a></div></div>
 </header>
 
 <section>
   <div class="container">
     <p class="section-label">Pour qui</p>
     <h2 class="section-title">Les métiers qui gèrent des réservations</h2>
-    <p class="section-sub">Quand les demandes, la flotte ou les chambres se gèrent à la main, un CRM change le quotidien.</p>
+    <p class="section-sub">Quand les demandes, la flotte ou les chambres se gèrent à la main, un CRM change le quotidien. Nous le concevons aussi pour les agences de voyage, les offices de tourisme et toute autre activité.</p>
     <div class="grid-3">
       <div class="card"><h3>Location de véhicules</h3><p>Planning de la flotte, contrats et états des lieux, rappels de retours et d'entretiens.</p></div>
       <div class="card"><h3>Hôtels</h3><p>Réservations directes, fiches clients et historique des séjours, relances.</p></div>
@@ -422,7 +478,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <h2 class="section-title">Le CRM : vos questions</h2>
     <details><summary>Combien dure l'audit ?</summary><p>20 minutes : 5 minutes sur votre fonctionnement actuel, 10 minutes pour repérer les pertes de temps, 5 minutes de restitution.</p></details>
     <details><summary>L'audit est-il vraiment gratuit ?</summary><p>Oui, sans engagement. Vous recevez un compte rendu d'une page après l'appel. Si un CRM n'est pas nécessaire pour votre activité, nous vous le disons.</p></details>
-    <details><summary>Pour quels métiers ?</summary><p>Nous sommes capables de développer un CRM sur mesure pour toute activité. L'audit gratuit de 20 minutes sert à voir ce dont la vôtre a besoin.</p></details>
+    <details><summary>Pour quels métiers ?</summary><p>Nous sommes capables de développer un CRM sur mesure pour toute activité : location de véhicules, hôtels, spas, agences de voyage, offices de tourisme… L'audit gratuit de 20 minutes sert à voir ce dont la vôtre a besoin.</p></details>
     <details><summary>Mes données existantes sont-elles reprises ?</summary><p>Oui. L'import de vos données existantes (tableurs, listes de clients) fait partie de l'offre.</p></details>
     <details><summary>Combien coûte un CRM ?</summary><p>Le prix dépend de votre besoin. Il vous est communiqué par écrit après l'audit, avant tout démarrage.</p></details>
     <details><summary>Quelle différence avec un logiciel du marché ?</summary><p>Un CRM sur mesure est configuré pour le fonctionnement de votre agence, pas l'inverse. L'audit sert aussi à vérifier si un outil existant suffit.</p></details>
@@ -444,6 +500,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="cross-text">AgenSyd est une agence web basée à Lyon 6e. Découvrez aussi <a href="agence-web-lyon.html">notre agence web à Lyon</a>, <a href="hotels.html">les sites pour hôtels</a>, <a href="restaurants.html">les sites pour restaurants</a>, <a href="spas.html">les sites pour spas</a> et <a href="sous-traitance.html">la sous-traitance en marque blanche</a>.</p>
   </div>
 </section>
+
+</main>
 
 <footer>
   <p>© 2025 SYD INVEST, AgenSyd · SIRET 104 059 954 00012 · 45 boulevard des Belges, 69006 Lyon · <a href="tel:+33698312855">06 98 31 28 55</a></p>

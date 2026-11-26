@@ -71,7 +71,10 @@ window.addEventListener('load',function(){setTimeout(load,3000);});})();
       "about": {
         "@id": "https://www.agensyd.fr/abonnement-site-web.html#service"
       },
-      "inLanguage": "fr-FR"
+      "inLanguage": "fr-FR",
+      "breadcrumb": {
+        "@id": "https://www.agensyd.fr/abonnement-site-web.html#breadcrumb"
+      }
     },
     {
       "@type": "FAQPage",
@@ -109,6 +112,58 @@ window.addEventListener('load',function(){setTimeout(load,3000);});})();
           }
         }
       ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.agensyd.fr/#organization",
+      "name": "AgenSyd",
+      "legalName": "SYD INVEST",
+      "url": "https://www.agensyd.fr/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.agensyd.fr/logo.png"
+      },
+      "email": "contact@agensyd.fr",
+      "telephone": "+33698312855",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "45 boulevard des Belges",
+        "postalCode": "69006",
+        "addressLocality": "Lyon",
+        "addressCountry": "FR"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/agensyd/",
+        "https://www.instagram.com/agensyd/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.agensyd.fr/#website",
+      "url": "https://www.agensyd.fr/",
+      "name": "AgenSyd",
+      "publisher": {
+        "@id": "https://www.agensyd.fr/#organization"
+      },
+      "inLanguage": "fr-FR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.agensyd.fr/abonnement-site-web.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://www.agensyd.fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Site web en abonnement",
+          "item": "https://www.agensyd.fr/abonnement-site-web.html"
+        }
+      ]
     }
   ]
 }
@@ -123,7 +178,7 @@ window.addEventListener('load',function(){setTimeout(load,3000);});})();
       --gradient-soft: #E8EEFF;
       --bg: #FFFFFF; --surface: #FFFFFF; --surface-2: #F3F7FF;
       --border: #E1E7F5; --border-strong: #BFD0F5;
-      --text: #0A1033; --text-2: #4A5278; --text-3: #8089AD;
+      --text: #0A1033; --text-2: #4A5278; --text-3: #66708F;
       --radius: 16px; --radius-sm: 10px;
       --shadow: 0 4px 16px rgba(30,60,255,.08), 0 2px 6px rgba(0,0,0,.04);
       --shadow-lg: 0 20px 60px rgba(30,60,255,.14), 0 8px 24px rgba(0,0,0,.06);
@@ -261,7 +316,7 @@ window.addEventListener('load',function(){setTimeout(load,3000);});})();
     .hx-glass:hover { transform: rotate(0deg) !important; }
     .hx-big { font-family: 'Archivo Black', 'Arial Black', Impact, sans-serif; font-size: 2.3rem; line-height: 1; color: #fff; text-shadow: 0.03rem 0.03rem 0 #0A1FA0, 0.06rem 0.06rem 0 #0A1FA0, 0.09rem 0.09rem 0 #0A1FA0, 0.12rem 0.12rem 0 #0A1FA0, 0.15rem 0.15rem 0 #0A1FA0, 0.18rem 0.18rem 0 #0A1FA0, 0.21rem 0.21rem 0 #0A1FA0; margin-bottom: .6rem; }
     .hx-n { font-weight: 700; font-size: 1rem; color: #fff; margin: 0; }
-    .hx-m { font-size: .72rem; color: rgba(255,255,255,.85); margin: .3rem 0 0; }
+    .hx-m { font-size: .72rem; color: rgba(255,255,255,.95); margin: .3rem 0 0; }
     @keyframes hx-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -14px; } }
     @keyframes hx-spin { to { transform: rotate(360deg); } }
     .hx-badge { position: absolute; z-index: 40; width: 7.6rem; height: 7.6rem; border-radius: 50%; background: #4DB8FF; color: #0A1033;
@@ -341,6 +396,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </nav>
 
+<main id="main">
 <header class="hero">
   <div class="hx-grid" aria-hidden="true"></div>
   <div class="container hero-grid"><div>
@@ -351,7 +407,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="index.html#contact" class="btn btn-primary">Démarrer mon projet</a>
       <a href="site-web-rapide.html" class="btn btn-ghost">Voir la rapidité de livraison</a>
     </div>
-  </div><div class="hx-cards-col"><div class="hx-card"><div class="hx-glass"><div class="hx-big">89€</div><p class="hx-n">Par mois, dès</p><p class="hx-m">la formule Essentiel</p></div></div><div class="hx-card"><div class="hx-glass"><div class="hx-big">12</div><p class="hx-n">Mois minimum</p><p class="hx-m">mensualités fixes</p></div></div><a class="hx-badge " href="index.html#contact" aria-label="Devis gratuit sous 2 heures, démarrer mon projet"><div class="ring" aria-hidden="true"><svg viewBox="0 0 100 100"><path id="hxCircle" d="M 50, 50 m -36, 0 a 36,36 0 1,1 72,0 a 36,36 0 1,1 -72,0" fill="none"/><text><textPath href="#hxCircle" startOffset="0%" textLength="222" lengthAdjust="spacing">Devis gratuit sous 2h • Voir mon site •</textPath></text></svg></div><svg class="go" viewBox="0 0 100 100" aria-hidden="true"><path d="M20,80 Q 40,50 30,30 T 80,20"/><path d="M60,10 L80,20 L70,40"/></svg></a></div></div>
+  </div><div class="hx-cards-col"><div class="hx-card"><div class="hx-glass"><div class="hx-big">89€</div><p class="hx-n">Par mois, dès</p><p class="hx-m">la formule Essentiel</p></div></div><div class="hx-card"><div class="hx-glass"><div class="hx-big">12</div><p class="hx-n">Mois minimum</p><p class="hx-m">mensualités fixes</p></div></div><a class="hx-badge " href="index.html#contact" aria-label="Devis gratuit sous 2h, voir mon site"><div class="ring" aria-hidden="true"><svg viewBox="0 0 100 100"><path id="hxCircle" d="M 50, 50 m -36, 0 a 36,36 0 1,1 72,0 a 36,36 0 1,1 -72,0" fill="none"/><text><textPath href="#hxCircle" startOffset="0%" textLength="222" lengthAdjust="spacing">Devis gratuit sous 2h • Voir mon site •</textPath></text></svg></div><svg class="go" viewBox="0 0 100 100" aria-hidden="true"><path d="M20,80 Q 40,50 30,30 T 80,20"/><path d="M60,10 L80,20 L70,40"/></svg></a></div></div>
 </header>
 <section>
   <div class="container">
@@ -400,6 +456,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="cross-text">AgenSyd est une agence web basée à Lyon 6e. Découvrez aussi <a href="agence-web-lyon.html">notre agence web à Lyon</a>, <a href="crm.html">le CRM sur mesure</a>, <a href="hotels.html">les sites pour hôtels</a>, <a href="restaurants.html">les sites pour restaurants</a>, <a href="spas.html">les sites pour spas</a> et <a href="sous-traitance.html">la sous-traitance en marque blanche</a>.</p>
   </div>
 </section>
+
+</main>
 
 <footer>
   <p>© 2025 SYD INVEST, AgenSyd · SIRET 104 059 954 00012 · 45 boulevard des Belges, 69006 Lyon · <a href="tel:+33698312855">06 98 31 28 55</a></p>
