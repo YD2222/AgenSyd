@@ -24,3 +24,5 @@ main > section:first-child a.underline, main > section:first-child a[href="#fonc
 main > section:first-child input { border-radius: 999px; }
 main > section:nth-child(2) { position: relative; background: #fff; border-radius: 2.5rem 2.5rem 0 0; box-shadow: 0 -20px 50px rgba(0,0,40,.2); margin-top: -2.5rem; padding-top: 1.5rem; }
 h2.font-display, h3.font-display { font-family: 'Archivo Black','Arial Black',Impact,sans-serif; text-transform: uppercase; letter-spacing: -.02em; }
+
+.xlinks{max-width:72rem;margin:0 auto;padding:1.5rem 1.25rem 2.5rem;font-size:.875rem;color:#4a5278;display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;border-top:1px solid #e1e7f5}.xlinks a{color:#1e3cff;text-decoration:underline;text-underline-offset:3px}

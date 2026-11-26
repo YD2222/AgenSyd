@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-NB92428T');</script>
+<!-- Google Tag Manager (chargé après la première interaction ou 3 s après le chargement) -->
+<script>
+(function(){var done=false;function load(){if(done)return;done=true;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NB92428T');}
+['scroll','pointerdown','keydown','touchstart'].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true});});
+window.addEventListener('load',function(){setTimeout(load,3000);});})();
+</script>
 <!-- End Google Tag Manager -->
 
   <meta charset="UTF-8" />
@@ -17,7 +17,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" /></noscript>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
@@ -114,6 +115,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .logo-syd { background: none; -webkit-text-fill-color: #4DB8FF; color: #4DB8FF; }
     .nav-back { color: #fff; border: 1px solid rgba(255,255,255,.4); border-radius: 999px; padding: 6px 14px; }
     .nav-back:hover { background: rgba(255,255,255,.14); color: #fff; text-decoration: none; }
+
+    /* ─── Maillage interne ─── */
+    .foot-links { margin-top: 10px; font-size: .85rem; line-height: 1.9; }
+    .cross { padding: 0 0 36px; }
+    .cross-text { text-align: center; color: var(--text-2); font-size: .95rem; max-width: 820px; margin: 0 auto; }
+    .cross-text a { color: var(--brand); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 </style>
 </head>
 <body>
@@ -247,7 +254,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </main>
 
 <footer>
-  <p>© 2025 SYD INVEST, AgenSyd. Tous droits réservés. &nbsp;|&nbsp; <a href="mentions-legales.html">Mentions légales</a> &nbsp;|&nbsp; <a href="cgu.html">CGV</a></p>
+  <p>© 2025 SYD INVEST, AgenSyd · SIRET 104 059 954 00012 · 45 boulevard des Belges, 69006 Lyon · <a href="tel:+33698312855">06 98 31 28 55</a></p>
+  <div class="foot-links"><a href="index.html">Accueil</a> &nbsp;|&nbsp; <a href="hotels.html">Sites pour hôtels</a> &nbsp;|&nbsp; <a href="restaurants.html">Sites pour restaurants</a> &nbsp;|&nbsp; <a href="spas.html">Sites pour spas</a> &nbsp;|&nbsp; <a href="site-web-rapide.html">Site web rapide</a> &nbsp;|&nbsp; <a href="abonnement-site-web.html">Mensualités</a> &nbsp;|&nbsp; <a href="agence-web-lyon.html">Agence web Lyon</a> &nbsp;|&nbsp; <a href="crm.html">CRM sur mesure</a> &nbsp;|&nbsp; <a href="sous-traitance.html">Sous-traitance</a> &nbsp;|&nbsp; <a href="mentions-legales.html">Mentions légales</a></div>
 </footer>
 
 </body>

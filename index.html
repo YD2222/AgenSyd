@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-NB92428T');</script>
+<!-- Google Tag Manager (chargé après la première interaction ou 3 s après le chargement) -->
+<script>
+(function(){var done=false;function load(){if(done)return;done=true;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NB92428T');}
+['scroll','pointerdown','keydown','touchstart'].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true});});
+window.addEventListener('load',function(){setTimeout(load,3000);});})();
+</script>
 <!-- End Google Tag Manager -->
 
   <meta charset="UTF-8" />
@@ -27,7 +27,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Inter:wght@400;500;600&family=Archivo+Black&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Archivo+Black&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Archivo+Black&display=swap" rel="stylesheet" /></noscript>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -337,8 +338,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     }
     #navbar.scrolled {
       background: rgba(255,255,255,.92);
-      backdrop-filter: blur(20px) saturate(180%);
-      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       box-shadow: 0 1px 0 var(--border);
     }
     #navbar .container { max-width: 1320px; }
@@ -978,7 +979,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .hx-stage { position: relative; width: 100%; max-width: 1100px; padding: 8px 0 56px; }
     .hx-title { margin: 0; display: flex; flex-direction: column; gap: 6px; text-transform: uppercase; letter-spacing: -.03em; line-height: .88;
       font-family: 'Archivo Black', 'Arial Black', Impact, sans-serif; font-weight: 900; position: relative; z-index: 10; }
-    .hx-title span { display: block; white-space: nowrap; text-shadow: 0.0062em 0.0062em 0 #0A1FA0, 0.0124em 0.0124em 0 #0A1FA0, 0.0186em 0.0186em 0 #0A1FA0, 0.0248em 0.0248em 0 #0A1FA0, 0.031em 0.031em 0 #0A1FA0, 0.0372em 0.0372em 0 #0A1FA0, 0.0434em 0.0434em 0 #0A1FA0, 0.0496em 0.0496em 0 #0A1FA0, 0.0558em 0.0558em 0 #0A1FA0, 0.062em 0.062em 0 #0A1FA0, 0.0682em 0.0682em 0 #0A1FA0, 0.0744em 0.0744em 0 #0A1FA0, 0.0806em 0.0806em 0 #0A1FA0, 0.0868em 0.0868em 0 #0A1FA0; }
+    .hx-title span { display: block; white-space: nowrap; text-shadow: 0.0124em 0.0124em 0 #0A1FA0, 0.0248em 0.0248em 0 #0A1FA0, 0.0372em 0.0372em 0 #0A1FA0, 0.0496em 0.0496em 0 #0A1FA0, 0.062em 0.062em 0 #0A1FA0, 0.0744em 0.0744em 0 #0A1FA0, 0.0868em 0.0868em 0 #0A1FA0; }
     .hx-l1 { align-self: flex-start; margin-left: 10%; font-size: clamp(1.9rem, 6.2vw, 5.2rem); color: #4DB8FF; position: relative; z-index: 30; }
     .hx-l2 { align-self: center; font-size: clamp(2.6rem, 9.2vw, 7rem); color: #fff; position: relative; z-index: 20; }
     .hx-l3 { align-self: flex-start; margin-left: 22%; font-size: clamp(1.9rem, 6.2vw, 5.2rem); color: #fff; }
@@ -1085,7 +1086,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     #comparison, #testimonials, #pricing { background: #F3F7FF; }
     .cta-wrapper, #agencies { background-image: linear-gradient(to right, rgba(255,255,255,.09) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,.09) 1px, transparent 1px); background-size: 4rem 4rem; }
     .cta-wrapper { border-radius: 2.5rem; }
-    .cta-text-col h2 { text-shadow: 0.012rem 0.012rem 0 #0A1FA0, 0.024rem 0.024rem 0 #0A1FA0, 0.036rem 0.036rem 0 #0A1FA0, 0.048rem 0.048rem 0 #0A1FA0, 0.06rem 0.06rem 0 #0A1FA0, 0.072rem 0.072rem 0 #0A1FA0, 0.084rem 0.084rem 0 #0A1FA0, 0.096rem 0.096rem 0 #0A1FA0, 0.108rem 0.108rem 0 #0A1FA0; }
+    .cta-text-col h2 { text-shadow: 0.024rem 0.024rem 0 #0A1FA0, 0.048rem 0.048rem 0 #0A1FA0, 0.072rem 0.072rem 0 #0A1FA0, 0.096rem 0.096rem 0 #0A1FA0, 0.108rem 0.108rem 0 #0A1FA0; }
 
     /* ─── Section CRM ─── */
     #crm { padding: 100px 0; background: #fff; }
@@ -1109,6 +1110,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     #navbar .nav-cta .btn { padding: 10px 18px; font-size: .86rem; }
     #navbar .nav-cta .btn-icon { width: 42px; height: 42px; padding: 0; justify-content: center; }
     #navbar .nav-cta .btn-icon svg { width: 18px; height: 18px; }
+
+    /* Menu sans flou sur mobile (moins de calcul GPU) */
+    @media (max-width: 768px) { #navbar.scrolled { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(255,255,255,.97); } .hx-glass { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(255,255,255,.22); } }
 </style>
 </head>
 <body>
@@ -2015,7 +2019,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
     </div>
     <div class="footer-bottom">
-      <p class="footer-copy">© 2025 SYD INVEST, AgenSyd. Tous droits réservés. Fait en France avec amour.</p>
+      <p class="footer-copy">© 2025 SYD INVEST, AgenSyd · SIRET 104 059 954 00012 · 45 boulevard des Belges, 69006 Lyon. Tous droits réservés. Fait en France avec amour.</p>
     </div>
   </div>
 </footer>
